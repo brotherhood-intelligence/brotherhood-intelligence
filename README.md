@@ -1,6 +1,6 @@
 # Brotherhood Intelligence
 
-Brotherhood Intelligence is a software company building AI products for business operations, customer feedback, and reputation management.
+Brotherhood Intelligence — the AI systems and software engineering division of Brotherhood Consulting & Brotherhood Group building AI products for business operations, customer feedback, and reputation management.
 
 ## Products and websites
 
